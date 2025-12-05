@@ -1,0 +1,50 @@
+2025-12-05 12:21:52 - __main__ - INFO - ============================================================
+2025-12-05 12:21:52 - __main__ - INFO - Download-Image Tool v2.0 - Starting
+2025-12-05 12:21:52 - __main__ - INFO - ============================================================
+2025-12-05 12:21:52 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-05 12:21:53 - src.integrations.google_sheets - WARNING - Error resolving GID 123456789: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+2025-12-05 12:21:53 - src.integrations.google_sheets - WARNING - Could not ensure header: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE/values/Sheet1%21A1%3AC1?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+2025-12-05 12:21:53 - __main__ - INFO - Reading product list from Google Sheets...
+2025-12-05 12:21:54 - src.integrations.google_sheets - WARNING - Error resolving GID 0: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+2025-12-05 12:21:54 - src.integrations.google_sheets - ERROR - HTTP error reading sheet: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE/values/Sheet1%21A%3AZ?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+2025-12-05 12:21:54 - __main__ - ERROR - ============================================================
+2025-12-05 12:21:54 - __main__ - ERROR - ✗ Fatal Error
+2025-12-05 12:21:54 - __main__ - ERROR - ============================================================
+2025-12-05 12:21:54 - __main__ - ERROR - HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE/values/Sheet1%21A%3AZ?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+Traceback (most recent call last):
+  File "D:\vokoto\downloads_image_vokoto\main.py", line 56, in main
+    products = sheet_service.read_products(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\vokoto\downloads_image_vokoto\src\integrations\google_sheets.py", line 78, in read_products
+    ).execute()
+      ^^^^^^^^^
+  File "C:\Users\vokha\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\googleapiclient\_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vokha\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\googleapiclient\http.py", line 938, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 404 when requesting https://sheets.googleapis.com/v4/spreadsheets/YOUR_SHEET_ID_HERE/values/Sheet1%21A%3AZ?alt=json returned "Requested entity was not found.". Details: "Requested entity was not found.">
+2025-12-05 12:25:37 - __main__ - INFO - ============================================================
+2025-12-05 12:25:37 - __main__ - INFO - Download-Image Tool v2.0 - Starting
+2025-12-05 12:25:37 - __main__ - INFO - ============================================================
+2025-12-05 12:25:37 - googleapiclient.discovery_cache - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-12-05 12:25:39 - __main__ - INFO - Reading product list from Google Sheets...
+2025-12-05 12:25:40 - __main__ - INFO - Found 4 valid products
+2025-12-05 12:25:41 - __main__ - INFO - Pending downloads: 4 products
+2025-12-05 12:25:41 - __main__ - INFO - ------------------------------------------------------------
+2025-12-05 12:25:41 - src.services.download_service - WARNING - Etsy-4380428833: Skipped 7 invalid URLs
+2025-12-05 12:25:43 - __main__ - INFO - ------------------------------------------------------------
+2025-12-05 12:25:43 - __main__ - INFO - Writing results to output sheet...
+2025-12-05 12:25:43 - __main__ - INFO - ============================================================
+2025-12-05 12:25:43 - __main__ - INFO - Download Summary
+2025-12-05 12:25:43 - __main__ - INFO - ============================================================
+2025-12-05 12:25:43 - __main__ - INFO - Duration      : 6.0s
+2025-12-05 12:25:43 - __main__ - INFO - Products      : 4
+2025-12-05 12:25:43 - __main__ - INFO - Images        : 24/31
+2025-12-05 12:25:43 - __main__ - INFO - Success Rate  : 77.4%
+2025-12-05 12:25:43 - __main__ - INFO - ------------------------------------------------------------
+2025-12-05 12:25:43 - __main__ - WARNING - Partial Failures:
+2025-12-05 12:25:43 - __main__ - WARNING -   • Etsy-4380428833: 0/7 images
+2025-12-05 12:25:43 - __main__ - INFO - ============================================================
+2025-12-05 12:25:43 - __main__ - INFO - ✓ Process completed successfully
+2025-12-05 12:25:43 - __main__ - INFO - ============================================================
